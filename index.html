@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>डॉ. बांगर दातांचा दवाखाना | ॲडव्हान्स्ड इम्प्लांट सेंटर, बीड</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        :root {
+            --navy-dark: #091d36;
+            --navy-primary: #0f3057;
+            --blue-accent: #1b6ca8;
+            --blue-light: #e8f1f8;
+            --text-dark: #1a2433;
+            --text-muted: #4a5568;
+            --white: #ffffff;
+            --bg-soft: #f4f7fa;
+            --shadow-sm: 0 4px 12px rgba(15, 48, 87, 0.08);
+            --shadow-md: 0 10px 25px rgba(15, 48, 87, 0.14);
+            --radius: 14px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            color: var(--text-dark);
+            background-color: var(--white);
+            line-height: 1.65;
+        }
+
+        .top-bar {
+            background-color: var(--navy-dark);
+            color: var(--white);
+            font-size: 0.88rem;
+            padding: 8px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .top-bar span i {
+            color: #63b3ed;
+            margin-right: 6px;
+        }
+
+        .top-bar a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        header {
+            background: var(--white);
+            box-shadow: var(--shadow-sm);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 12px 5%;
+        }
+
+        .nav-container {
+            max-width: 1240px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .brand-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, var(--navy-primary), var(--blue-accent));
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            box-shadow: 0 4px 10px rgba(27, 108, 168, 0.3);
+        }
+
+        .brand-text h1 {
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: var(--navy-primary);
+            line-height: 1.2;
+        }
+
+        .brand-text p {
+            font-size: 0.78rem;
+            color: var(--blue-accent);
+            font-weight: 600;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            gap: 24px;
+        }
+
+        nav ul li {
+            position: relative;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--navy-primary);
+            font-weight: 600;
+            font-size: 0.98rem;
+            padding: 8px 4px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            transition: color 0.25s;
+        }
+
+        nav ul li a:hover {
+            color: var(--blue-accent);
+        }
+
+        .dropdown-menu {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background: var(--white);
+            min-width: 280px;
+            border-radius: 10px;
+            box-shadow: var(--shadow-md);
+            border-top: 3px solid var(--navy-primary);
+            padding: 10px 0;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(10px);
+            transition: all 0.25s ease;
+            z-index: 1001;
+        }
+
+        .dropdown:hover .dropdown-menu,
+        .dropdown.active .dropdown-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .dropdown-menu li {
+            width: 100%;
+        }
+
+        .dropdown-menu li a {
+            padding: 11px 18px;
+            font-size: 0.92rem;
+            color: var(--text-dark);
+            border-bottom: 1px solid #f0f4f8;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .dropdown-menu li:last-child a {
+            border-bottom: none;
+        }
+
+        .dropdown-menu li a:hover {
+            background-color: var(--blue-light);
+            color: var(--navy-primary);
+            padding-left: 22px;
+        }
+
+        .btn-nav {
+            background-color: var(--navy-primary);
+            color: var(--white) !important;
+            padding: 10px 20px !important;
+            border-radius: 8px;
+            transition: background 0.3s !important;
+        }
+
+        .btn-nav:hover {
+            background-color: var(--blue-accent) !important;
+        }
+
+        .hero {
+            background: linear-gradient(120deg, #f0f6fc 0%, #ffffff 60%, #e3eef9 100%);
+            padding: 60px 5% 70px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .hero-container {
+            max-width: 1240px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .badge-est {
+            display: inline-block;
+            background-color: var(--navy-primary);
+            color: var(--white);
+            padding: 5px 14px;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-bottom: 14px;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--navy-primary);
+            line-height: 1.25;
+            margin-bottom: 16px;
+        }
+
+        .hero p.lead {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-bottom: 26px;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+
+        .btn-primary {
+            background: var(--navy-primary);
+            color: var(--white);
+            padding: 14px 26px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 6px 15px rgba(15, 48, 87, 0.25);
+            transition: transform 0.2s, background 0.2s;
+        }
+
+        .btn-primary:hover {
+            background: var(--blue-accent);
+            transform: translateY(-2px);
+        }
+
+        .btn-whatsapp {
+            background: #1f8b4c;
+            color: var(--white);
+            padding: 14px 24px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: transform 0.2s, background 0.2s;
+        }
+
+        .btn-whatsapp:hover {
+            background: #18703d;
+            transform: translateY(-2px);
+        }
+
+        .doctor-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 28px;
+            box-shadow: var(--shadow-md);
+            border-left: 6px solid var(--navy-primary);
+        }
+
+        .doctor-card h3 {
+            color: var(--navy-primary);
+            font-size: 1.45rem;
+            font-weight: 800;
+            margin-bottom: 4px;
+        }
+
+        .doctor-card .qual {
+            color: var(--blue-accent);
+            font-weight: 700;
+            font-size: 0.95rem;
+            margin-bottom: 14px;
+        }
+
+        .doctor-card ul {
+            list-style: none;
+            margin-bottom: 18px;
+        }
+
+        .doctor-card ul li {
+            padding: 6px 0;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--text-dark);
+        }
+
+        .doctor-card ul li i {
+            color: var(--navy-primary);
+            width: 18px;
+        }
+
+        .timing-box {
+            background: var(--blue-light);
+            padding: 12px 16px;
+            border-radius: 10px;
+            font-size: 0.92rem;
+            color: var(--navy-primary);
+            font-weight: 600;
+        }
+
+        .problem-section {
+            padding: 70px 5%;
+            background-color: var(--white);
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto 45px;
+        }
+
+        .section-header h2 {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--navy-primary);
+            margin-bottom: 10px;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            font-size: 1.02rem;
+        }
+
+        .problem-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .problem-tab {
+            background: var(--bg-soft);
+            border: 2px solid #dce6f2;
+            border-radius: var(--radius);
+            padding: 24px 18px;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .problem-tab:hover, .problem-tab.active {
+            background: var(--navy-primary);
+            border-color: var(--navy-primary);
+            color: var(--white);
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .problem-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            background: var(--white);
+            color: var(--navy-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            margin-bottom: 16px;
+        }
+
+        .problem-tab h3 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .problem-tab p {
+            font-size: 0.88rem;
+            opacity: 0.85;
+        }
+
+        .solution-panel {
+            max-width: 1200px;
+            margin: 28px auto 0;
+            background: var(--blue-light);
+            border-radius: var(--radius);
+            padding: 30px;
+            border: 1px solid #c3d9ee;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            animation: fadeIn 0.35s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .solution-info {
+            max-width: 750px;
+        }
+
+        .solution-info h4 {
+            color: var(--navy-primary);
+            font-size: 1.35rem;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .solution-info p {
+            color: var(--text-dark);
+            font-size: 1rem;
+            margin-bottom: 12px;
+        }
+
+        .solution-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .solution-tags span {
+            background: var(--white);
+            color: var(--navy-primary);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .treatments-section {
+            padding: 70px 5%;
+            background-color: var(--bg-soft);
+        }
+
+        .treatments-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 24px;
+        }
+
+        .treatment-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 28px;
+            box-shadow: var(--shadow-sm);
+            border-top: 4px solid var(--navy-primary);
+            transition: transform 0.25s, box-shadow 0.25s;
+        }
+
+        .treatment-card:target, .treatment-card.highlight {
+            box-shadow: 0 0 0 3px var(--blue-accent), var(--shadow-md);
+            transform: translateY(-4px);
+        }
+
+        .treatment-card h3 {
+            color: var(--navy-primary);
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .treatment-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 16px;
+        }
+
+        .treatment-link {
+            color: var(--blue-accent);
+            font-weight: 700;
+            text-decoration: none;
+            font-size: 0.92rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .tech-section {
+            padding: 70px 5%;
+            background: var(--white);
+        }
+
+        .tech-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .tech-item {
+            padding: 22px;
+            border-radius: 12px;
+            background: var(--bg-soft);
+            border-left: 4px solid var(--blue-accent);
+        }
+
+        .tech-item h4 {
+            color: var(--navy-primary);
+            font-size: 1.08rem;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .tech-item p {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .contact-section {
+            padding: 70px 5%;
+            background: var(--navy-primary);
+            color: var(--white);
+        }
+
+        .contact-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        .contact-details h2 {
+            font-size: 2rem;
+            font-weight: 800;
+            margin-bottom: 14px;
+        }
+
+        .info-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            margin-bottom: 18px;
+        }
+
+        .info-row i {
+            background: rgba(255,255,255,0.12);
+            padding: 12px;
+            border-radius: 10px;
+            color: #63b3ed;
+            font-size: 1.1rem;
+        }
+
+        .info-row a {
+            color: var(--white);
+            text-decoration: none;
+        }
+
+        .appointment-form {
+            background: var(--white);
+            color: var(--text-dark);
+            padding: 32px;
+            border-radius: var(--radius);
+        }
+
+        .appointment-form h3 {
+            color: var(--navy-primary);
+            font-size: 1.4rem;
+            font-weight: 800;
+            margin-bottom: 18px;
+        }
+
+        .form-group {
+            margin-bottom: 14px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: 5px;
+            color: var(--navy-primary);
+        }
+
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 11px 14px;
+            border: 1.5px solid #cbd5e0;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 0.95rem;
+        }
+
+        .btn-submit {
+            width: 100%;
+            background: var(--navy-primary);
+            color: var(--white);
+            border: none;
+            padding: 14px;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+            font-family: inherit;
+            margin-top: 6px;
+        }
+
+        .btn-submit:hover {
+            background: var(--blue-accent);
+        }
+
+        footer {
+            background: var(--navy-dark);
+            color: #cbd5e0;
+            text-align: center;
+            padding: 20px 5%;
+            font-size: 0.88rem;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--navy-primary);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        @media (max-width: 960px) {
+            .hero-container, .contact-container {
+                grid-template-columns: 1fr;
+            }
+            .problem-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .mobile-menu-btn {
+                display: block;
+            }
+            nav ul {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 72px;
+                left: 0;
+                width: 100%;
+                background: var(--white);
+                padding: 20px 5%;
+                box-shadow: var(--shadow-md);
+                align-items: flex-start;
+                gap: 12px;
+            }
+            nav ul.show-mobile {
+                display: flex;
+            }
+            .dropdown-menu {
+                position: static;
+                opacity: 1;
+                visibility: visible;
+                transform: none;
+                box-shadow: none;
+                border-top: none;
+                padding-left: 16px;
+                display: none;
+            }
+            .dropdown.active .dropdown-menu {
+                display: block;
+            }
+        }
+        @media (max-width: 560px) {
+            .problem-grid {
+                grid-template-columns: 1fr;
+            }
+            .hero h2 {
+                font-size: 1.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <span><i class="fa-solid fa-clock"></i> वेळ: सकाळी १० ते ३ | सायंकाळी ६ ते ९ (रविवारी सुपर स्पेशालिस्ट व्हिजिट उपलब्ध)</span>
+        <span>
+            <i class="fa-solid fa-phone"></i> <a href="tel:+919860794426">98607 94426</a> / <a href="tel:+919860794968">98607 94968</a>
+        </span>
+    </div>
+
+    <header>
+        <div class="nav-container">
+            <a href="#" class="brand">
+                <div class="brand-icon"><i class="fa-solid fa-tooth"></i></div>
+                <div class="brand-text">
+                    <h1>डॉ. बांगर दातांचा दवाखाना</h1>
+                    <p>स्थापना : २०१० • ॲडव्हान्स्ड इम्प्लांट सेंटर, बीड</p>
+                </div>
+            </a>
+
+            <button class="mobile-menu-btn" onclick="toggleMobileNav()" aria-label="Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav>
+                <ul id="mainNavList">
+                    <li><a href="#home">मुख्य पृष्ठ</a></li>
+                    
+                    <li class="dropdown" id="treatmentDropdown">
+                        <a href="#treatments" onclick="toggleDropdown(event)">
+                            उपचार (Treatments) <i class="fa-solid fa-chevron-down" style="font-size: 0.78rem;"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#treat-implant" onclick="highlightTreatment('treat-implant')">१. डेंटल इम्प्लांट व फिक्स दात <i class="fa-solid fa-arrow-right"></i></a></li>
+                            <li><a href="#treat-rct" onclick="highlightTreatment('treat-rct')">२. आधुनिक रूट कॅनॉल (RCT) <i class="fa-solid fa-arrow-right"></i></a></li>
+                            <li><a href="#treat-smile" onclick="highlightTreatment('treat-smile')">३. स्माईल डिझायनिंग व कॉस्मेटिक <i class="fa-solid fa-arrow-right"></i></a></li>
+                            <li><a href="#treat-ortho" onclick="highlightTreatment('treat-ortho')">४. वेडेवाकडे दात सरळ करणे <i class="fa-solid fa-arrow-right"></i></a></li>
+                            <li><a href="#treat-surgery" onclick="highlightTreatment('treat-surgery')">५. अक्कल दाढ व जबड्याची शस्त्रक्रिया <i class="fa-solid fa-arrow-right"></i></a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="#technology">आधुनिक सुविधा</a></li>
+                    <li><a href="#contact">संपर्क व पत्ता</a></li>
+                    <li><a href="#appointment" class="btn-nav">अपॉइंटमेंट घ्या</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div>
+                <span class="badge-est">२०१० पासून बीडमधील विश्वासार्ह दंतसेवा</span>
+                <h2>अत्याधुनिक सुविधा आणि वेदनारहित ॲडव्हान्स्ड दंत उपचार</h2>
+                <p class="lead">
+                    इम्पोर्टेड मशिन्स, 3D स्कॅनर आणि तज्ज्ञ डॉक्टरांच्या मार्गदर्शनाखाली तुमच्या कुटुंबाच्या दातांच्या सर्व समस्यांवर अचूक आणि सुरक्षित उपचार.
+                </p>
+                <div class="hero-actions">
+                    <a href="#appointment" class="btn-primary"><i class="fa-solid fa-calendar-check"></i> अपॉइंटमेंट बुक करा</a>
+                    <a href="https://wa.me/919860794426?text=नमस्कार%20डॉ.%20बांगर%20डेंटल%20क्लिनिक,%20मला%20अपॉइंटमेंट%20हवी%20आहे." target="_blank" class="btn-whatsapp">
+                        <i class="fa-brands fa-whatsapp"></i> व्हॉट्सॲपवर संपर्क करा
+                    </a>
+                </div>
+            </div>
+
+            <div class="doctor-card">
+                <h3>डॉ. महेश बयाजीराव बांगर</h3>
+                <p class="qual">BDS, PGDHHCM (मुंबई) • Ex. आर्मी डेंटल सर्जन</p>
+                <ul>
+                    <li><i class="fa-solid fa-user-doctor"></i> दंत व मुखरोग तज्ज्ञ (१६+ वर्षांचा अनुभव)</li>
+                    <li><i class="fa-solid fa-hospital"></i> मुंबई, पुणे, छ. संभाजीनगर येथील सुपर स्पेशालिस्ट डॉक्टरांची व्हिजिट (दर रविवारी)</li>
+                    <li><i class="fa-solid fa-location-dot"></i> साठे चौक, क्षीरसागर कॉम्प्लेक्स, ट्रेंड्स मॉल समोर, जालना रोड, बीड</li>
+                </ul>
+                <div class="timing-box">
+                    <i class="fa-regular fa-clock"></i> दवाखान्याची वेळ: स. १० ते ३ | सायं. ६ ते ९
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="problem-section">
+        <div class="section-header">
+            <h2>तुमची समस्या निवडा, योग्य उपचार जाणून घ्या</h2>
+            <p>खालील ४ पर्यायांपैकी तुमच्या दातांची समस्या निवडा—आम्ही तुम्हाला त्यावरील अचूक उपचार दाखवू.</p>
+        </div>
+
+        <div class="problem-grid">
+            <div class="problem-tab active" onclick="selectProblem(0, this)">
+                <div class="problem-icon"><i class="fa-solid fa-bolt"></i></div>
+                <h3>१. मला दातदुखी आहे</h3>
+                <p>दातात तीव्र वेदना, ठणका किंवा सूज आहे का?</p>
+            </div>
+
+            <div class="problem-tab" onclick="selectProblem(1, this)">
+                <div class="problem-icon"><i class="fa-solid fa-tooth"></i></div>
+                <h3>२. माझा दात पडला आहे</h3>
+                <p>एक किंवा जास्त दात नसल्याने जेवताना त्रास होतो का?</p>
+            </div>
+
+            <div class="problem-tab" onclick="selectProblem(2, this)">
+                <div class="problem-icon"><i class="fa-solid fa-face-smile-beam"></i></div>
+                <h3>३. मला सुंदर हास्य हवे आहे</h3>
+                <p>वेडेवाकडे, पुढे आलेले किंवा पिवळसर दात सुधारायचे आहेत का?</p>
+            </div>
+
+            <div class="problem-tab" onclick="selectProblem(3, this)">
+                <div class="problem-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <h3>४. दातांची कीड व स्वच्छता</h3>
+                <p>दातांना कीड लागणे, हिरड्यांतून रक्त येणे किंवा नियमित तपासणी.</p>
+            </div>
+        </div>
+
+        <div class="solution-panel" id="solutionPanel">
+            <div class="solution-info">
+                <h4 id="solTitle">परफेक्ट रूट कॅनॉल (RCT) व त्वरित वेदनाशमन उपचार</h4>
+                <p id="solDesc">जपानी Root-ZX अपेक्स लोकेटर व X-Smart एंडोमोटर उपकरणांच्या साहाय्याने वेदनारहित आणि अचूक रूट कॅनॉल उपचार करून तुमचा नैसर्गिक दात वाचवला जातो.</p>
+                <div class="solution-tags" id="solTags">
+                    <span>जपानी Root-ZX तंत्रज्ञान</span>
+                    <span>डिजिटल RVG एक्स-रे</span>
+                    <span>वेदनारहित उपचार</span>
+                </div>
+            </div>
+            <div>
+                <a href="#appointment" id="solBtn" class="btn-primary" onclick="preselectAppointment('रूट कॅनॉल व दातदुखी उपचार')">
+                    या उपचारासाठी अपॉइंटमेंट घ्या <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="treatments-section" id="treatments">
+        <div class="section-header">
+            <h2>आमचे प्रमुख दंत उपचार</h2>
+            <p>सर्व दंतरोगांवरील उच्च दर्जाच्या उपचारांकरिता ॲडव्हान्स्ड, इम्पोर्टेड मशिन्स व मटेरियल उपलब्ध.</p>
+        </div>
+
+        <div class="treatments-grid">
+            <div class="treatment-card" id="treat-implant">
+                <h3><i class="fa-solid fa-screwdriver"></i> १. डेंटल इम्प्लांट व फिक्स दात</h3>
+                <p>हाडात स्क्रू (इम्प्लांट) टाकून दाताच्या कलरचे सिरॅमिक व झिरकोनियाचे मजबूत फिक्स दात बसवणे. तसेच फिक्स संपूर्ण व आंशिक कवळी बसवण्याची सोय.</p>
+                <a href="#appointment" class="treatment-link" onclick="preselectAppointment('डेंटल इम्प्लांट व फिक्स दात')">तपासणी बुक करा <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="treatment-card" id="treat-rct">
+                <h3><i class="fa-solid fa-microscope"></i> २. आधुनिक रूट कॅनॉल (RCT)</h3>
+                <p>परफेक्ट रूट कॅनॉल होण्यासाठी लागणारे जपानी Root-ZX अपेक्स लोकेटर व X-Smart एंडोमोटर उपकरणांची अद्ययावत सोय.</p>
+                <a href="#appointment" class="treatment-link" onclick="preselectAppointment('आधुनिक रूट कॅनॉल (RCT)')">तपासणी बुक करा <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="treatment-card" id="treat-smile">
+                <h3><i class="fa-solid fa-wand-magic-sparkles"></i> ३. स्माईल डिझायनिंग व कॉस्मेटिक</h3>
+                <p>ॲडव्हान्स्ड ऑस्ट्रियन मशिनद्वारे दाताच्या रंगाचे पांढरे कंपोझिट भरून नैसर्गिक आणि आकर्षक स्माईल डिझायनिंग.</p>
+                <a href="#appointment" class="treatment-link" onclick="preselectAppointment('स्माईल डिझायनिंग')">तपासणी बुक करा <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="treatment-card" id="treat-ortho">
+                <h3><i class="fa-solid fa-teeth"></i> ४. वेडेवाकडे दात सरळ करणे</h3>
+                <p>पुढे आलेले, फट असलेले व वेडेवाकडे दात आधुनिक ब्रेसेस आणि अलाइनर्सच्या साहाय्याने सरळ करणे.</p>
+                <a href="#appointment" class="treatment-link" onclick="preselectAppointment('वेडेवाकडे दात सरळ करणे')">तपासणी बुक करा <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="treatment-card" id="treat-surgery">
+                <h3><i class="fa-solid fa-user-shield"></i> ५. अक्कल दाढ व जबड्याची शस्त्रक्रिया</h3>
+                <p>अक्कल दाढेचे आणि जबड्याच्या फ्रॅक्चर व गाठींवरील अत्याधुनिक आणि सुरक्षित शस्त्रक्रिया तज्ज्ञ सर्जनमार्फत.</p>
+                <a href="#appointment" class="treatment-link" onclick="preselectAppointment('अक्कल दाढ / जबड्याची शस्त्रक्रिया')">तपासणी बुक करा <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="tech-section" id="technology">
+        <div class="section-header">
+            <h2>अत्याधुनिक मशिनरी व विशेष सुविधा</h2>
+            <p>अचूक निदान आणि सुरक्षित उपचारांसाठी जागतिक दर्जाची उपकरणे.</p>
+        </div>
+
+        <div class="tech-grid">
+            <div class="tech-item">
+                <h4>ॲडव्हान्स्ड 3D स्कॅनर</h4>
+                <p>दातांचे अचूक डिजिटल माप घेण्यासाठी आधुनिक 3D स्कॅनरद्वारे उपचार उपलब्ध.</p>
+            </div>
+            <div class="tech-item">
+                <h4>कोरियन R.V.G. डिजिटल एक्स-रे</h4>
+                <p>अत्यंत कमी रेडिएशनमध्ये दातांचा स्पष्ट कॉम्प्युटराईज्ड डिजिटल एक्स-रे.</p>
+            </div>
+            <div class="tech-item">
+                <h4>सुपर स्पेशालिस्ट व्हिजिट</h4>
+                <p>मुंबई, पुणे आणि छ. संभाजीनगर येथील सुपर स्पेशालिस्ट डॉक्टरांच्या व्हिजिट दर रविवारी उपलब्ध.</p>
+            </div>
+            <div class="tech-item">
+                <h4>Ex. आर्मी डेंटल सर्जन अनुभव</h4>
+                <p>डॉ. महेश बांगर यांचा शिस्तबद्ध, स्वच्छ आणि रुग्णस्नेही उपचारांचा प्रदीर्घ अनुभव.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <div class="contact-container">
+            <div class="contact-details">
+                <h2>संपर्क करा व दवाखान्याला भेट द्या</h2>
+                <p style="margin-bottom: 24px; opacity: 0.9;">तुमच्या दातांच्या कोणत्याही समस्येसाठी आजच संपर्क साधा किंवा ऑनलाइन अपॉइंटमेंट नोंदवा.</p>
+
+                <div class="info-row">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <strong>दवाखान्याचा पत्ता:</strong><br>
+                        साठे चौक, क्षीरसागर कॉम्प्लेक्स, ट्रेंड्स मॉल समोर, जालना रोड, बीड - ४३११२२.
+                    </div>
+                </div>
+
+                <div class="info-row">
+                    <i class="fa-solid fa-phone-volume"></i>
+                    <div>
+                        <strong>फोन व व्हॉट्सॲप नंबर:</strong><br>
+                        <a href="tel:+919860794426">९८६०७ ९४४२६ (WhatsApp)</a><br>
+                        <a href="tel:+919860794968">९८६०७ ९४९६८</a>
+                    </div>
+                </div>
+
+                <div class="info-row">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <strong>ई-मेल आयडी:</strong><br>
+                        <a href="mailto:drbangarmahesh11@gmail.com">drbangarmahesh11@gmail.com</a>
+                    </div>
+                </div>
+
+                <div class="info-row">
+                    <i class="fa-solid fa-clock"></i>
+                    <div>
+                        <strong>दवाखान्याची वेळ:</strong><br>
+                        सकाळी १०:०० ते दुपारी ३:०० | सायंकाळी ६:०० ते रात्री ९:००
+                    </div>
+                </div>
+            </div>
+
+            <div class="appointment-form" id="appointment">
+                <h3>ऑनलाइन अपॉइंटमेंट नोंदवा</h3>
+                <form onsubmit="sendToWhatsApp(event)">
+                    <div class="form-group">
+                        <label>रुग्णाचे पूर्ण नाव *</label>
+                        <input type="text" id="patientName" placeholder="उदा. राजेश कुलकर्णी" required>
+                    </div>
+                    <div class="form-group">
+                        <label>मोबाईल नंबर *</label>
+                        <input type="tel" id="patientPhone" placeholder="उदा. 98XXXXXXXX" required>
+                    </div>
+                    <div class="form-group">
+                        <label>उपचाराचा प्रकार निवडा</label>
+                        <select id="treatmentSelect">
+                            <option value="सामान्य दंत तपासणी">सामान्य दंत तपासणी</option>
+                            <option value="डेंटल इम्प्लांट व फिक्स दात">१. डेंटल इम्प्लांट व फिक्स दात</option>
+                            <option value="आधुनिक रूट कॅनॉल (RCT)">२. आधुनिक रूट कॅनॉल (RCT)</option>
+                            <option value="स्माईल डिझायनिंग">३. स्माईल डिझायनिंग व कॉस्मेटिक</option>
+                            <option value="वेडेवाकडे दात सरळ करणे">४. वेडेवाकडे दात सरळ करणे</option>
+                            <option value="अक्कल दाढ / जबड्याची शस्त्रक्रिया">५. अक्कल दाढ व जबड्याची शस्त्रक्रिया</option>
+                            <option value="रूट कॅनॉल व दातदुखी उपचार">दातदुखी व सूज उपचार</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>पसंतीची तारीख</label>
+                        <input type="date" id="preferredDate" required>
+                    </div>
+                    <button type="submit" class="btn-submit">
+                        <i class="fa-brands fa-whatsapp"></i> व्हॉट्सॲपवर अपॉइंटमेंट पाठवा
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        © २०२६ डॉ. बांगर दातांचा दवाखाना (Dr. Bangar Dental Clinic), बीड. सर्व हक्क राखीव.
+    </footer>
+
+    <script>
+        const solutions = [
+            {
+                title: "परफेक्ट रूट कॅनॉल (RCT) व त्वरित वेदनाशमन उपचार",
+                desc: "जपानी Root-ZX अपेक्स लोकेटर व X-Smart एंडोमोटर उपकरणांच्या साहाय्याने वेदनारहित आणि अचूक रूट कॅनॉल उपचार करून तुमचा नैसर्गिक दात वाचवला जातो.",
+                tags: ["जपानी Root-ZX तंत्रज्ञान", "डिजिटल RVG एक्स-रे", "वेदनारहित उपचार"],
+                treatmentValue: "आधुनिक रूट कॅनॉल (RCT)"
+            },
+            {
+                title: "डेंटल इम्प्लांट, सिरॅमिक व झिरकोनिया फिक्स दात",
+                desc: "हाडात स्क्रू (इम्प्लांट) टाकून नैसर्गिक दातासारखे दिसणारे व मजबूत फिक्स दात बसवले जातात. तसेच फिक्स संपूर्ण व आंशिक कवळीची सोय उपलब्ध आहे.",
+                tags: ["झिरकोनिया फिक्स दात", "ॲडव्हान्स्ड इम्प्लांट सेंटर", "फिक्स कवळी"],
+                treatmentValue: "डेंटल इम्प्लांट व फिक्स दात"
+            },
+            {
+                title: "स्माईल डिझायनिंग आणि वेडेवाकडे दात सरळ करणे",
+                desc: "ॲडव्हान्स्ड ऑस्ट्रियन मशिनद्वारे पांढरे कंपोझिट भरणे तसेच पुढे आलेले व वेडेवाकडे दात सरळ करून तुमचे हास्य अधिक सुंदर बनवले जाते.",
+                tags: ["ऑस्ट्रियन स्माईल डिझायनिंग", "3D स्कॅनर सुविधा", "दात सरळ करणे"],
+                treatmentValue: "स्माईल डिझायनिंग"
+            },
+            {
+                title: "दातांची कीड उपचार व संपूर्ण मुखरोग तपासणी",
+                desc: "कोरियन R.V.G. कॉम्प्युटराईज्ड डिजिटल एक्स-रेद्वारे दातांची कीड, हिरड्यांचे आजार आणि अक्कल दाढेच्या समस्यांचे अचूक निदान व उपचार.",
+                tags: ["कोरियन RVG एक्स-रे", "इम्पोर्टेड मटेरियल", "नियमित दंत तपासणी"],
+                treatmentValue: "सामान्य दंत तपासणी"
+            }
+        ];
+
+        function selectProblem(index, element) {
+            document.querySelectorAll('.problem-tab').forEach(tab => tab.classList.remove('active'));
+            element.classList.add('active');
+
+            const data = solutions[index];
+            const panel = document.getElementById('solutionPanel');
+            
+            document.getElementById('solTitle').innerText = data.title;
+            document.getElementById('solDesc').innerText = data.desc;
+            
+            const tagsContainer = document.getElementById('solTags');
+            tagsContainer.innerHTML = data.tags.map(tag => `<span>${tag}</span>`).join('');
+
+            const btn = document.getElementById('solBtn');
+            btn.setAttribute('onclick', `preselectAppointment('${data.treatmentValue}')`);
+
+            panel.style.animation = 'none';
+            panel.offsetHeight; 
+            panel.style.animation = null;
+        }
+
+        function toggleMobileNav() {
+            document.getElementById('mainNavList').classList.toggle('show-mobile');
+        }
+
+        function toggleDropdown(event) {
+            if (window.innerWidth <= 960) {
+                event.preventDefault();
+                document.getElementById('treatmentDropdown').classList.toggle('active');
+            }
+        }
+
+        function highlightTreatment(cardId) {
+            document.getElementById('mainNavList').classList.remove('show-mobile');
+            document.querySelectorAll('.treatment-card').forEach(c => c.classList.remove('highlight'));
+            const targetCard = document.getElementById(cardId);
+            if (targetCard) {
+                targetCard.classList.add('highlight');
+                setTimeout(() => targetCard.classList.remove('highlight'), 3000);
+            }
+        }
+
+        function preselectAppointment(treatmentName) {
+            const select = document.getElementById('treatmentSelect');
+            select.value = treatmentName;
+        }
+
+       function sendToWhatsApp(event) {
+            event.preventDefault();
+            const name = document.getElementById('patientName').value;
+            const phone = document.getElementById('patientPhone').value;
+            const treatment = document.getElementById('treatmentSelect').value;
+            const date = document.getElementById('preferredDate').value;
+
+            const message = `नमस्कार डॉ. बांगर दातांचा दवाखाना,%0Aमला खालील तपशिलानुसार अपॉइंटमेंट हवी आहे:%0A%0A*नाव:* ${name}%0A*मोबाईल:* ${phone}\%0A*उपचार:* ${treatment}%0A*तारीख:* ${date}`;  window.open(`https://wa.me/919860794426?text=${message}`, '_blank');
+        }
+    </script>
+</body>
+</html>
